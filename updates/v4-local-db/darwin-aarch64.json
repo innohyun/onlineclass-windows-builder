@@ -1,11 +1,11 @@
 {
-  "version": "0.2.212",
-  "notes": "# ClassAiMate 교사 데스크 0.2.212\n\n- 교사 데스크에서 수업 시간표, 학급 보드, 실천 기록, 목표와 팀 업무를 더 쉽게 확인하고 관리할 수 있습니다.\n- Yearbook에서 시간표 변경 사유와 학기 백업·복원 기능이 개선됐습니다. 이전에 발급한 학기 시간표 외부 공개 링크는 종료됩니다.\n- Mac과 Windows의 교사 데스크에서 앱 업데이트를 확인할 수 있습니다.",
-  "pub_date": "2026-11-29T21:54:04.863Z",
+  "version": "0.2.214",
+  "notes": "# ClassAiMate 교사 데스크 0.2.214\n\n- 설정 6개 탭 개편, 학급 자료 복사·기기 보호·클라우드 복구 및 독립 하단 도구 모음을 반영했습니다.\n- 자리배치 칠판 좌표·배치 근거 일원화, 배치도만 복제, 5단계·책상 회전·3/4/5개월 이력 자동 배치와 과제 점검 다음 학생 자동 이동을 적용했습니다.\n- 루틴 점검·매일수학·팀 편성·퀴즈·공지 관리·게임 운영·학부모 관리·저축 은행 교사 데스크 UX 8종을 통합했습니다.\n- Mac과 Windows의 교사 데스크에서 서명된 앱 내 자동 업데이트를 확인할 수 있습니다.",
+  "pub_date": "2026-11-30T15:14:34.632Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTdHVWJPYzlOQ2VIQ2NyMTdpeXZOOTlDY0VZQTFOSXVSSE45RVdRRytxWnVsM3JhdnhNWFVTa3lnWHJKYVpLS0czTWdaM1lvM1dzbGd6QzFIWlVUWVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc4NDk5CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjEyCk1yYlpxcEx0emJyR1prSUdVR1pqSTZFV1o1QUFFZCtSZ1RNQ3pDcTYxa0JzMm10SHdOM2J6MUhwdkkvQytLNFRuTGJXZXN1TjFBemdJSzJ2dndtMENRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.212/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTE5cDZjSWR4Mll1QnozVlkyVHpRbjlKU2ZWL0NFc0UzbEZwU2lqNkU0Z1lBVFNWOHBjeTM2K1ZXMkxIN3hrRi9mZklKOTdqTmxqUlh5QjlVY3J6RlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUxNjU3CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjE0ClA2OG9WMWFBQmtkV2hCMWIrN0tBeVhBbEZ0Uk9nclpIRlFmVStoaUtHTjRtVzFVaC9mUkNWVmF6aFpuMFpwKzkxdkoyNHRXdVNGa0M2V0NSbnlIQUFnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.214/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
