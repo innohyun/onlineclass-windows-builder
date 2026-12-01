@@ -1,11 +1,11 @@
 {
-  "version": "0.2.214",
-  "notes": "# ClassAiMate 교사 데스크 0.2.214\n\n- 설정 6개 탭 개편, 학급 자료 복사·기기 보호·클라우드 복구 및 독립 하단 도구 모음을 반영했습니다.\n- 자리배치 칠판 좌표·배치 근거 일원화, 배치도만 복제, 5단계·책상 회전·3/4/5개월 이력 자동 배치와 과제 점검 다음 학생 자동 이동을 적용했습니다.\n- 루틴 점검·매일수학·팀 편성·퀴즈·공지 관리·게임 운영·학부모 관리·저축 은행 교사 데스크 UX 8종을 통합했습니다.\n- Mac과 Windows의 교사 데스크에서 서명된 앱 내 자동 업데이트를 확인할 수 있습니다.",
-  "pub_date": "2026-11-30T15:14:34.632Z",
+  "version": "0.2.215",
+  "notes": "교사 데스크 v4 0.2.215\n\n설정에서 계정 보안과 교사 역할 신청을 관리할 수 있습니다. 자리배치 편집 도구를 단계별로 정리하고, 팀 편성에 남녀 대항전과 TV 보기를 추가했습니다. 업무 노트 본문에는 문서 링크를 넣을 수 있으며, 특별실 사전 신청과 평가 전담 설정을 개선했습니다.",
+  "pub_date": "2026-12-01T15:21:26.281Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTlzMm9QbXZwK0trdFVyNFRoNU5pL0VmbjUrSDM2S3RyVXpVazBBZ244UVZLRWZCVGt4UWhDRnZRcm1TRnRiNEt0cElPQk1YUEtwMHd4K1NFTUw5RFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUxNjU3CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjE0Clo3OHZjdHljN29QeWJteTROYWlibXl6QmNxdWpHSm01UDl3VHZkcDlabWsyVzBmblg1Q3loTTdpdW9DMVZZTzRXaVhOb0cwQURXdW56NmRNa2c3dkJ3PT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.214/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYThOTkNnVzcwdGZFcmVJeXE3QmVpWnV4MWU0SXJreGY2eVdHTHpiQ2wwbjhBc2RXSzNKVkVYY3dIWWM1VDFySTNsN2NNS0paczNCK1NxMHpUT0Q5Z1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM4NDQzCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjE1ClpoU3c3SE5OeEVhMjhhOENIVjJMNVhRRWxmcCtWSm9JY1JlKzlEUVBZajhiWGNCM0ZjcGFreGFWVDNGUERTaFZteVp3M20yNStmWTUzMGc0dXRlSkJ3PT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.215/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
