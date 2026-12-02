@@ -1,11 +1,11 @@
 {
-  "version": "0.2.216",
-  "notes": "교사 데스크 0.2.216에서 반편성, 학교 역할·권한 관리, 수업 원자료와 업무 노트를 개선했습니다. 설정에서 테마·글꼴·화면 너비를 조절할 수 있습니다. Mac에서 같은 백업 폴더의 경로 표기가 달라져 글쓰기 자료의 백업 확인이 보류되던 문제를 수정했습니다.",
-  "pub_date": "2026-12-02T17:41:52.035Z",
+  "version": "0.2.217",
+  "notes": "교사 데스크 0.2.217에서는 주간·연간 시간표에서 고정한 교시의 수업을 편집하고, 고정을 해제하면서 다른 교시로 옮길 수 있습니다. 전담 수업을 이동할 때 교체안을 이어서 작성할 수 있습니다. 이관한 업무 노트를 다른 폴더로 옮길 수 있게 했고, 음성 전사 탭을 다시 열 때 기존 설정과 기록을 즉시 표시합니다. 사이드바에서 네 주제의 전체 메뉴를 보고 자주 쓰는 메뉴를 별표로 고정할 수 있습니다.",
+  "pub_date": "2026-12-02T23:40:44.450Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYS9iSmJoNU1aUXBLc0Fsa3VvRk1OUiszaTVmMkJKVGpObDMvYkRGN2kwNWdCLy9Wb3RkYnBXUXBjM29YZHpMenczNEZXT2tHcGpZTTZRR3lkbStjOEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMzMjc3CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjE2ClJCMi9PWnhITUErQzBlbUFFektMUVhoZElwbGxoSjdTaVg5Q3F5Y2N4MWFZNTRtSzNoMmlqUnFCWFJKNnZPeWNDM1B2aWVYdnExUXBxUHpzOVdSTUNnPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.216/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTdyTU4rUWJRMmpJYkN6U2ZHSFNmUFJBR0VGdzRSVG5BVjNyZDBpTnF3Yk1DcXFOVm5ZMFNpWno0R0lQclMrZ2xzLzJZaXU1VC9TOEVoRHRFNzlDclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0ODI2CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjE3CnNBeXpsVUlxaDNQZ0pqeVlGRDQvTXFDT2pSWnZZdlp5dUk1VzRCaWIybnR2aEgxeEJxZlFaSnBtK3lDRXBIa1FZSDE2Y2ZvaFZLQjhtUmJqZ2VIVkRnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.217/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
