@@ -1,11 +1,11 @@
 {
-  "version": "0.2.219",
-  "notes": "교사 데스크 0.2.219\n\n- 업무 노트에서 하위 페이지로 이동하고 전용 사이드바에서 문서를 찾을 수 있습니다.\n- 팀 허브에서 일정과 업무를 작성하고, 업무 본문에 체크리스트 등 블록을 편집할 수 있습니다.\n- 교사 데스크에서 설문 작성·공유·응답 확인·발표를 이어갈 수 있습니다.\n- 설정을 그룹별 세로 메뉴로 정리하고, 파일 전사 중 다른 업무를 하면서 진행 상태를 확인할 수 있게 했습니다.\n- 데스크 문제 신고를 추가하고 퀴즈 클래식 개설·종료 복구와 맵 관전·결과 집계를 개선했습니다.",
-  "pub_date": "2026-12-03T15:17:07.324Z",
+  "version": "0.2.220",
+  "notes": "교사 데스크 0.2.219~0.2.220의 주요 변경 사항입니다.\n\n• 교사 데스크에서 설문을 만들고 공유한 뒤 응답을 확인하고 발표할 수 있습니다.\n• 사이드바와 설정 메뉴를 정리했습니다. ‘큰 글씨 · 시니어 모드’를 선택하거나 화면·모양 설정 일곱 가지를 개별 조절할 수 있습니다.\n• 과제 사진을 확대할 때 위쪽 빈 공간을 줄이고 아래쪽 조작 버튼이 잘리던 문제를 고쳤습니다.\n• ‘전체 보기’의 카드를 같은 크기로 맞추고 두 스마트 보드를 나란히 배치했습니다.\n• 클래식과 보물탐험대 퀴즈에 화면 효과와 효과음을 추가하고, 조선 후기 맵을 v2로 개선했습니다.\n• 음성 전사 결과를 복사하는 동작을 개선했습니다.",
+  "pub_date": "2026-12-03T16:54:21.527Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTVSWXNUbU9VOTNRM0krTmp4LzBNWjExZzhVbkd4OGd6aC8rM21GSDBWTWxJMHFIcUhEbWl3NElKSjFYc2IvRml6T0FmdFpLT05YYnI5Ym5qSDF4VGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzExMDA5CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjE5Cmt4TnBUUm1udDQxV2F5SndBL2RoM1Jwb1hNRjZ3aDF3dWJ4d1VGR1B0cVM1VnB6RTljdFJnWkRPZEZZZ2d5b2o0UXpkYk5aNGpPejRSa1pTdDJud0N3PT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.219/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYSttbE8yWks0QWxRdDVZbktLdnhUblRrNXRRRklQV1dRbFdhTDNKY1Vmd1MzT3lvb2tZMUVTajlBSlBlcVl3bVBZbG8yeEhEaE1Hd2xQQms0Q2Z6ekF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2ODQzCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjIwCi83eGZ4bWQvcVp1NVVlTThpemg2b3lsUWd5ZENGbHBMWnROMGxJOUxoaDA5S214UkhVNGdBV09EUVljb1pMUHBXY0RCMzM3cmhKZDJHZFpvVCs4MUFnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.220/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
