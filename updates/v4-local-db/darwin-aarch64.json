@@ -1,11 +1,11 @@
 {
-  "version": "0.2.218",
-  "notes": "교사 데스크 0.2.218\n\n- 시스템 설정에 맞춰 다크 테마를 적용하고, 글자 크기를 바꾸면 화면 요소도 함께 조절되도록 개선했습니다.\n- 화면별로 필요한 편집기를 불러오고 중복 조회를 줄여 시간표·과제·업무 노트 화면 전환을 개선했습니다.\n- 보드·문제 만들기·추가 과제도 공개 시각을 예약할 수 있습니다. 학생은 예약한 시각부터 과제를 열 수 있습니다.\n- 과제 상세에서 학생별 제출 글과 대표 사진을 카드로 미리 볼 수 있습니다.\n- 학생과 교사가 보드 글에 사진 두 장을 순서대로 첨부하고 발행할 수 있습니다.\n- 상점 요청을 선택하면 상세에서 승인·거절·환불을 처리할 수 있도록 좁은 창의 가로 잘림을 고쳤습니다.\n- 팀 허브 일정과 업무를 학교 전체에 공유하고 교사별 기본 공유 범위를 지정할 수 있습니다.\n- Mac 캘린더·미리 알림, Microsoft Outlook·To Do에 ClassAimate 전용 일정과 할 일을 연결할 수 있습니다.\n- 빠른 관찰과 상담을 한 창에서 기록하고 이력을 확인할 수 있습니다. 탭을 오가도 작성 중인 내용과 학생 선택을 유지합니다.\n\n0.2.217까지의 개선도 포함합니다. 반편성, 학교 역할·권한, 수업 자료와 업무 노트 정리를 개선했습니다. 시간표에서 고정한 교시를 편집하거나 옮기고, 자주 쓰는 메뉴를 별표로 고정할 수 있습니다. 음성 전사를 10분 단위로 처리하고 AI 연결 안내와 로그인·로컬 자료 보호를 개선했습니다.",
-  "pub_date": "2026-12-03T08:20:42.885Z",
+  "version": "0.2.219",
+  "notes": "교사 데스크 0.2.219\n\n- 업무 노트에서 하위 페이지로 이동하고 전용 사이드바에서 문서를 찾을 수 있습니다.\n- 팀 허브에서 일정과 업무를 작성하고, 업무 본문에 체크리스트 등 블록을 편집할 수 있습니다.\n- 교사 데스크에서 설문 작성·공유·응답 확인·발표를 이어갈 수 있습니다.\n- 설정을 그룹별 세로 메뉴로 정리하고, 파일 전사 중 다른 업무를 하면서 진행 상태를 확인할 수 있게 했습니다.\n- 데스크 문제 신고를 추가하고 퀴즈 클래식 개설·종료 복구와 맵 관전·결과 집계를 개선했습니다.",
+  "pub_date": "2026-12-03T15:17:07.324Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTZ6M0xkOWdmNnBJYkdDRXBKeXU3V1J6bHhVekdFditySXR4SVdIS0FQa2pSaGkzQW5TZ1ZVRFpRckZhY2dDeW9tSTRmOFZRYS9hLy9HMzMrZ29pYWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg1OTk5CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjE4CitQNDI2NzRpbGc1RW4ra0NHamRUdWlFclMxUlJnN2VkZFlPdGNueGxWNnZBUndxYnlBMHhHRW9ybnN1MmZaMmNSdk5YQXZEc00xL3Mwd0I0RGw2UkJnPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.218/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTJvTGhDL2ZnS3VYdmdtbHVlKzlaeHcyZTk5ZFVJSE5wd2hJMzZFZkV5K0ZhM2FzekRaWDVrNVlsMCtURHZIakd4aFNwSnVEQkF5RW4waU1Bb2RRcVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzExMDA5CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjE5Clg1QzJ1bGd5ZWtuOTBTVGF4Z3FXUUlmZVErNjVDOXB5bmQ4UTVSRmZ5ZGx5dGxMRnErbDlUaTY1VWZWQ05KYW5Ya29xUVVaRXlMejFPcU9rOFlRbUNBPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.219/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
