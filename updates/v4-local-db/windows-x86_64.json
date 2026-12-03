@@ -1,11 +1,11 @@
 {
-  "version": "0.2.217",
-  "notes": "교사 데스크 0.2.217에서는 주간·연간 시간표에서 고정한 교시의 수업을 편집하고, 고정을 해제하면서 다른 교시로 옮길 수 있습니다. 전담 수업을 이동할 때 교체안을 이어서 작성할 수 있습니다. 이관한 업무 노트를 다른 폴더로 옮길 수 있게 했고, 음성 전사 탭을 다시 열 때 기존 설정과 기록을 즉시 표시합니다. 사이드바에서 네 주제의 전체 메뉴를 보고 자주 쓰는 메뉴를 별표로 고정할 수 있습니다.",
-  "pub_date": "2026-12-02T23:40:44.450Z",
+  "version": "0.2.218",
+  "notes": "교사 데스크 0.2.218\n\n- 시스템 설정에 맞춰 다크 테마를 적용하고, 글자 크기를 바꾸면 화면 요소도 함께 조절되도록 개선했습니다.\n- 화면별로 필요한 편집기를 불러오고 중복 조회를 줄여 시간표·과제·업무 노트 화면 전환을 개선했습니다.\n- 보드·문제 만들기·추가 과제도 공개 시각을 예약할 수 있습니다. 학생은 예약한 시각부터 과제를 열 수 있습니다.\n- 과제 상세에서 학생별 제출 글과 대표 사진을 카드로 미리 볼 수 있습니다.\n- 학생과 교사가 보드 글에 사진 두 장을 순서대로 첨부하고 발행할 수 있습니다.\n- 상점 요청을 선택하면 상세에서 승인·거절·환불을 처리할 수 있도록 좁은 창의 가로 잘림을 고쳤습니다.\n- 팀 허브 일정과 업무를 학교 전체에 공유하고 교사별 기본 공유 범위를 지정할 수 있습니다.\n- Mac 캘린더·미리 알림, Microsoft Outlook·To Do에 ClassAimate 전용 일정과 할 일을 연결할 수 있습니다.\n- 빠른 관찰과 상담을 한 창에서 기록하고 이력을 확인할 수 있습니다. 탭을 오가도 작성 중인 내용과 학생 선택을 유지합니다.\n\n0.2.217까지의 개선도 포함합니다. 반편성, 학교 역할·권한, 수업 자료와 업무 노트 정리를 개선했습니다. 시간표에서 고정한 교시를 편집하거나 옮기고, 자주 쓰는 메뉴를 별표로 고정할 수 있습니다. 음성 전사를 10분 단위로 처리하고 AI 연결 안내와 로그인·로컬 자료 보호를 개선했습니다.",
+  "pub_date": "2026-12-03T08:20:42.885Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYS84Q3RIdWxZNnFtVUIrL0ZRMXorN0h6dHVydW1HRXlROVltZU9TUkdDL3Vzb3h2TmphSlk4RUFTOVlTcnh0alQ2MUFCUFV5N2hHMGVTa004bjFvTmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0ODI2CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjE3Cm5wQ01jSnFCdmEwZDBMYXh6K1BJeEYxWEZwUThuTlVBQmd4djVTZHhlUzhHUnJ1TXZZNHJOaEc3dnZISkk0SXNSbjdQbzBoSFFMQ0FsdlVmSmxINUNRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.217/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTI4U2FsdDgya2Z6RmpvWjlZY0RPYUk1eU9ZelRpa1UzTlRYRnRaQU5McCsyY204L3dJbThWejBHaU1nTDg1WkhmQTdvU01nRy9DQVJDcGlHZjJUOWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg1OTk5CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjE4CnBzUTd5YTRwcGdwV2lPVy9oNlpzejNubU1mNS9HYXhDQWJQWWU3UFBsbS90VDlHL3ZBdVZqV1d1Q1VoUGp4c2dla3NqNFZMNFAyR2RjS3VPS0N4U0NnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.218/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
