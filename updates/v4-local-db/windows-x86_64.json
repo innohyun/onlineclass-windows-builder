@@ -1,11 +1,11 @@
 {
-  "version": "0.2.220",
-  "notes": "교사 데스크 0.2.219~0.2.220의 주요 변경 사항입니다.\n\n• 교사 데스크에서 설문을 만들고 공유한 뒤 응답을 확인하고 발표할 수 있습니다.\n• 사이드바와 설정 메뉴를 정리했습니다. ‘큰 글씨 · 시니어 모드’를 선택하거나 화면·모양 설정 일곱 가지를 개별 조절할 수 있습니다.\n• 과제 사진을 확대할 때 위쪽 빈 공간을 줄이고 아래쪽 조작 버튼이 잘리던 문제를 고쳤습니다.\n• ‘전체 보기’의 카드를 같은 크기로 맞추고 두 스마트 보드를 나란히 배치했습니다.\n• 클래식과 보물탐험대 퀴즈에 화면 효과와 효과음을 추가하고, 조선 후기 맵을 v2로 개선했습니다.\n• 음성 전사 결과를 복사하는 동작을 개선했습니다.",
-  "pub_date": "2026-12-03T16:54:21.527Z",
+  "version": "0.2.221",
+  "notes": "교사 데스크 0.2.221은 과제 운영에서 활동 제출 현황 TV를 독립 창으로 엽니다. 반편성에는 수영초 기준표와 연속 ㄹ자 배치를 반영하고, 남녀 교차 배치의 미리보기를 조정했습니다. 통합 화면 배경 처리와 음성 전사 준비 동작도 개선했습니다.\n\nWindows x64 설치본과 Apple Silicon Mac 설치본을 제공합니다. 0.2.220 사용자는 교사 데스크의 업데이트 메뉴에서 새 버전으로 이동할 수 있습니다.",
+  "pub_date": "2026-12-04T03:55:36.468Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYSttbE8yWks0QWxRdDVZbktLdnhUblRrNXRRRklQV1dRbFdhTDNKY1Vmd1MzT3lvb2tZMUVTajlBSlBlcVl3bVBZbG8yeEhEaE1Hd2xQQms0Q2Z6ekF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2ODQzCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjIwCi83eGZ4bWQvcVp1NVVlTThpemg2b3lsUWd5ZENGbHBMWnROMGxJOUxoaDA5S214UkhVNGdBV09EUVljb1pMUHBXY0RCMzM3cmhKZDJHZFpvVCs4MUFnPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.220/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYXd4L2pZaHBtQ0QvZnByNThKbExoVjJGVnBscTM0M0ROaWdBOS8vRDZnZEg2WDZtSE5FRk4zZzFod1NpSE1zTnZCdklSWjNqd1lOb09mVDRQZlFraGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU1NzE1CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjIxCmw1RHQzMnhEU3grNitvcUpWcVkyNENYZ3pGdVdpZ1FCVWNwN29hSmYrRTMvMHllMFZveFZHRDI5SWdQWlNrRXRvdFMzQ0RINWRTc25iMGtTVjNsdkNnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.221/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
