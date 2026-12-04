@@ -1,11 +1,11 @@
 {
-  "version": "0.2.224",
-  "notes": "교사 데스크 0.2.224\n\n- 학부모 관리의 ‘코드 관리’에서 코드를 재발급·회수하고 표시명을 저장할 수 있습니다. 코드 복사와 QR 출력도 지원합니다.\n- 맵 퀴즈는 연결된 동안 방 상태 변경을 즉시 받습니다. 연결이 끊기면 재연결 후 최신 상태를 확인합니다.\n- 교사 웹에서 키보드와 마우스를 사용할 때 발생하던 반복 세션 조회를 줄였습니다.",
-  "pub_date": "2026-12-04T12:32:33.201Z",
+  "version": "0.2.225",
+  "notes": "교사 데스크 0.2.225\n\n- 반편성을 네 단계로 진행합니다. 학년 자료를 여는 데 걸리는 시간을 줄이고 단계별 안내를 갱신했습니다.\n- 교사 데스크 메뉴에서 좁은 창에서도 표와 조작 버튼을 확인할 수 있도록 화면 배치를 수정했습니다.\n- 데스크 MCP와 첨부 미리보기의 개인정보 보호를 강화했습니다.",
+  "pub_date": "2026-12-04T15:00:36.756Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTJtTWFHT0VOUnlGcVRuSWRwTkJOY2M5ZGNXRkNJTTBMWTVUdW9MOUpZeHRRSkpYcnE5RWM1OTZ0dkxIeDRHRkRzRDUyWWFJSTRZS1pEZWdFY0NGSHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MzkzCWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjI0CkVBVzdYbjI4QVl5QmRDTGNWbFdDbU1SWkdlMExMSks5RW9QMjNTRUFPK2RhLy83WUc0MUtFWFR3RlZWaC9HUTRmUmw1b2hId2dmaUorSmJXVXZFWkNnPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.224/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTJvcXQzNjVXSXg2VWNmTTdDNXZJSVhNVmx5Q20zZEhWQjllMmJNS0JLSFYzUlpBc3JRNVMvMGRRaTlwM0dZcXdySW10Z1U2dW8vMXlONmR6VWtJTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2NDE4CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjI1CmNUOC9lNVFKcktVM3luaHlnV3FIQm9Db0M3Z2F4ZDhYbmtlQ1ljWTJFZzRGcUw3RE1lOEdhZmNJRzJYNCtESmYzWDdZak1wckIyaDJLT2FvMVFvU0RnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.225/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }

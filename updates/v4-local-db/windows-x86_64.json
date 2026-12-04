@@ -1,11 +1,11 @@
 {
-  "version": "0.2.224",
-  "notes": "교사 데스크 0.2.224\n\n- 학부모 관리의 ‘코드 관리’에서 코드를 재발급·회수하고 표시명을 저장할 수 있습니다. 코드 복사와 QR 출력도 지원합니다.\n- 맵 퀴즈는 연결된 동안 방 상태 변경을 즉시 받습니다. 연결이 끊기면 재연결 후 최신 상태를 확인합니다.\n- 교사 웹에서 키보드와 마우스를 사용할 때 발생하던 반복 세션 조회를 줄였습니다.",
-  "pub_date": "2026-12-04T12:32:33.201Z",
+  "version": "0.2.225",
+  "notes": "교사 데스크 0.2.225\n\n- 반편성을 네 단계로 진행합니다. 학년 자료를 여는 데 걸리는 시간을 줄이고 단계별 안내를 갱신했습니다.\n- 교사 데스크 메뉴에서 좁은 창에서도 표와 조작 버튼을 확인할 수 있도록 화면 배치를 수정했습니다.\n- 데스크 MCP와 첨부 미리보기의 개인정보 보호를 강화했습니다.",
+  "pub_date": "2026-12-04T15:00:36.756Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTBQcCs2ZGwrejZJcU5ZdDFlUVYxMU8rMU4yekwzdkFJZk1NbDdXRWRNZU9Gd0RQRmJtNHVuMlY0ODMwaDFhdk9vOWdKRERHRCtEalV0UjQ1NTYwQmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MzkzCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjI0CnMwU3Rsd2psbVFuN0Q3VG80SHBWWEdqMUphVlg3TG5nM1c0QU1sMFN3akJNZktudS8wU1BjVHRFMy9aOTd0VWhYOTk2WGFGQ1A1Q2ZBK2dreTBiUURnPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.224/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTRteEQreHlPSXVmZmJwclJualBSaFlXbUd2bkhaaG1jdE85d2lrVlVTdGRnVyswSjU1c0FNS1ljRVdqYmlKejVkaGhtQ21pRGNMeHI1KzF0MXRvcWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2NDE4CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjI1CkErQm5HbjZrQ0JRalpYdmNDemlVcEgrTko0YUtsVy9Gc2hGN3M0WC9OWEY0SWtyT1FPYUtlWTQrandLbDRQWWlFZjFTaVhqRXpBRHpMWG5NY0Nvd0JRPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.225/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
