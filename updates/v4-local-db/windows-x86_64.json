@@ -1,11 +1,11 @@
 {
-  "version": "0.2.222",
-  "notes": "교사 데스크에서 자주 쓰는 과제 유형을 즐겨찾기에 담고, 홈과 활동 TV에서 미제출 출결 서류를 확인할 수 있습니다. 패드 관리 및 학생 Google 계정 연결을 위한 화면을 추가했습니다. 실제 Google 입장과 패드 푸시는 학교용 운영 연동 설정이 필요합니다.\n\n학생은 맵 퀴즈·보물탐험대·아바타 생존전 대기실에서 아바타와 스킨, 모자를 바꿀 수 있습니다.",
-  "pub_date": "2026-12-04T07:30:07.481Z",
+  "version": "0.2.223",
+  "notes": "교사 데스크 0.2.223\n\n- 과제 검토에서 ‘평가 제외(X)’ 저장이 끝나면 다음 학생으로 이동합니다.\n- 교우관계 조사 결과지를 웹과 같은 서식으로 인쇄합니다. 긴 메타데이터도 A4 안에서 줄을 바꾸어 출력일을 읽을 수 있습니다.\n- 맵 퀴즈의 진행 화면에서 남은 시간과 게임 순위를 확인할 수 있습니다. 교사는 일반 맵의 오답 재도전 시간을 선택할 수 있습니다.",
+  "pub_date": "2026-12-04T09:45:38.981Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTRzZmtDdVRjM0tsY2l0Y2pHa21kR2tpeHNjd3A2MitUWm81dnJneDF3bmk0STVISVR3UWpaYkcvRjVhemJ5UFJmdVZ4U2x0WTJUZ0V6OFFoY2s0RHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5MzcyCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjIyCi9nYmRUR05QRksxVjRyVGcwelNzcFNqdkFPK0F3ajJoY0pldVhDZWdtRzRJSlQ4aXVSSElkeGgwcU1ZZVNRbzVhOXRwYWlTbWRLeWhLYlhnTDhLYUNRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.222/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTBwNWtIN1FBUDJrZC9aSnptSHdVRGdjV2k4MTU1MmltOG5icDM0VWlIQzVpRDlCNzlONFRUbjNnVHR0bU5kWnJFOGZWVlpEeXBrZlJ4VUVLMVlJZlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2Nzg3CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjIzCmxMRkdCM0JGa3NtNm5CbUtYTFN6MGh0dXh1UXBTTnc3Q1Y1YmhCRFpqcnlzYkQrUTNrMnIwZHl2T2R4SFQ0TlArNk5BT2FDMFNBeEg1dElCQWlKUEJ3PT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.223/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
