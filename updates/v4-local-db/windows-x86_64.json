@@ -1,11 +1,11 @@
 {
-  "version": "0.2.223",
-  "notes": "교사 데스크 0.2.223\n\n- 과제 검토에서 ‘평가 제외(X)’ 저장이 끝나면 다음 학생으로 이동합니다.\n- 교우관계 조사 결과지를 웹과 같은 서식으로 인쇄합니다. 긴 메타데이터도 A4 안에서 줄을 바꾸어 출력일을 읽을 수 있습니다.\n- 맵 퀴즈의 진행 화면에서 남은 시간과 게임 순위를 확인할 수 있습니다. 교사는 일반 맵의 오답 재도전 시간을 선택할 수 있습니다.",
-  "pub_date": "2026-12-04T09:45:38.981Z",
+  "version": "0.2.224",
+  "notes": "교사 데스크 0.2.224\n\n- 학부모 관리의 ‘코드 관리’에서 코드를 재발급·회수하고 표시명을 저장할 수 있습니다. 코드 복사와 QR 출력도 지원합니다.\n- 맵 퀴즈는 연결된 동안 방 상태 변경을 즉시 받습니다. 연결이 끊기면 재연결 후 최신 상태를 확인합니다.\n- 교사 웹에서 키보드와 마우스를 사용할 때 발생하던 반복 세션 조회를 줄였습니다.",
+  "pub_date": "2026-12-04T12:32:33.201Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTBwNWtIN1FBUDJrZC9aSnptSHdVRGdjV2k4MTU1MmltOG5icDM0VWlIQzVpRDlCNzlONFRUbjNnVHR0bU5kWnJFOGZWVlpEeXBrZlJ4VUVLMVlJZlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2Nzg3CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjIzCmxMRkdCM0JGa3NtNm5CbUtYTFN6MGh0dXh1UXBTTnc3Q1Y1YmhCRFpqcnlzYkQrUTNrMnIwZHl2T2R4SFQ0TlArNk5BT2FDMFNBeEg1dElCQWlKUEJ3PT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.223/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTBQcCs2ZGwrejZJcU5ZdDFlUVYxMU8rMU4yekwzdkFJZk1NbDdXRWRNZU9Gd0RQRmJtNHVuMlY0ODMwaDFhdk9vOWdKRERHRCtEalV0UjQ1NTYwQmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MzkzCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjI0CnMwU3Rsd2psbVFuN0Q3VG80SHBWWEdqMUphVlg3TG5nM1c0QU1sMFN3akJNZktudS8wU1BjVHRFMy9aOTd0VWhYOTk2WGFGQ1A1Q2ZBK2dreTBiUURnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.224/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
