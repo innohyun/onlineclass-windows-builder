@@ -1,11 +1,11 @@
 {
-  "version": "0.2.225",
-  "notes": "교사 데스크 0.2.225\n\n- 반편성을 네 단계로 진행합니다. 학년 자료를 여는 데 걸리는 시간을 줄이고 단계별 안내를 갱신했습니다.\n- 교사 데스크 메뉴에서 좁은 창에서도 표와 조작 버튼을 확인할 수 있도록 화면 배치를 수정했습니다.\n- 데스크 MCP와 첨부 미리보기의 개인정보 보호를 강화했습니다.",
-  "pub_date": "2026-12-04T15:00:36.756Z",
+  "version": "0.2.226",
+  "notes": "교사 데스크 0.2.226\n\n- 차년도 반편성 3단계 위저드·협의 작업실·공식 학급편성완성자료(.xlsx) 출력을 지원합니다.\n- 원자료 라이브러리 개편(한글 교과 필터·HWPX/쪽수 자동 추천), 과제 운영 통합·슬림화, 업무 노트 1차 UX 개편, 홈 출결 서류 요약, 수업 준비 Yearbook 카드·특별실 기본 고정을 반영했습니다.\n- 설정 → AI·MCP에서 ChatGPT·Claude·Codex·Cursor 원클릭 연결과 온보딩 프롬프트 5종·친화적 승인 화면을 제공합니다.",
+  "pub_date": "2026-12-06T04:48:13.000Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTRteEQreHlPSXVmZmJwclJualBSaFlXbUd2bkhaaG1jdE85d2lrVlVTdGRnVyswSjU1c0FNS1ljRVdqYmlKejVkaGhtQ21pRGNMeHI1KzF0MXRvcWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2NDE4CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjI1CkErQm5HbjZrQ0JRalpYdmNDemlVcEgrTko0YUtsVy9Gc2hGN3M0WC9OWEY0SWtyT1FPYUtlWTQrandLbDRQWWlFZjFTaVhqRXpBRHpMWG5NY0Nvd0JRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.225/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTBCcnlyd3hJdzYrQVZScWdvWUVMVGJMQllnc3NGWlBJaDIyV1IrZEtSL29zZ2MzaXdNczI5MEswVG9NUklsby82eE9meEFwNnpaMUFOMmFFRnZzY2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMxNTQ1CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjI2CjFqb2x5Z0liOFFVMEVlQUtjY0F0bURoeWorb0pOckxuaGhlWXB6cHV6aHNwck5nQjREN28weGpLOFlvZXZxYUtTekw3MDUyTlY3anJVV0ZnOFdZaUNnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.226/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }

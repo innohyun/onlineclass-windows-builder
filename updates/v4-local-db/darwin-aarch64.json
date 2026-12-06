@@ -1,11 +1,11 @@
 {
-  "version": "0.2.225",
-  "notes": "교사 데스크 0.2.225\n\n- 반편성을 네 단계로 진행합니다. 학년 자료를 여는 데 걸리는 시간을 줄이고 단계별 안내를 갱신했습니다.\n- 교사 데스크 메뉴에서 좁은 창에서도 표와 조작 버튼을 확인할 수 있도록 화면 배치를 수정했습니다.\n- 데스크 MCP와 첨부 미리보기의 개인정보 보호를 강화했습니다.",
-  "pub_date": "2026-12-04T15:00:36.756Z",
+  "version": "0.2.226",
+  "notes": "교사 데스크 0.2.226\n\n- 차년도 반편성 3단계 위저드·협의 작업실·공식 학급편성완성자료(.xlsx) 출력을 지원합니다.\n- 원자료 라이브러리 개편(한글 교과 필터·HWPX/쪽수 자동 추천), 과제 운영 통합·슬림화, 업무 노트 1차 UX 개편, 홈 출결 서류 요약, 수업 준비 Yearbook 카드·특별실 기본 고정을 반영했습니다.\n- 설정 → AI·MCP에서 ChatGPT·Claude·Codex·Cursor 원클릭 연결과 온보딩 프롬프트 5종·친화적 승인 화면을 제공합니다.",
+  "pub_date": "2026-12-06T04:48:13.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTJvcXQzNjVXSXg2VWNmTTdDNXZJSVhNVmx5Q20zZEhWQjllMmJNS0JLSFYzUlpBc3JRNVMvMGRRaTlwM0dZcXdySW10Z1U2dW8vMXlONmR6VWtJTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2NDE4CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjI1CmNUOC9lNVFKcktVM3luaHlnV3FIQm9Db0M3Z2F4ZDhYbmtlQ1ljWTJFZzRGcUw3RE1lOEdhZmNJRzJYNCtESmYzWDdZak1wckIyaDJLT2FvMVFvU0RnPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.225/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYXdOVW1mZWZFV1RkNlFqbFdXK2VzT082cy9kQzNrbVZUeFVNcjVTWWxzdkQ3QlVOYzBPdHIwUllWT1Q3VXdoR0dkTlFRMTBrOE9nNnJxb1NXRHk0RHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMxNTQ1CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjI2Ckd0bDB0eUxNUFRtSGw1MTBBczgyWEZDZDNHRjRKY1YvZWZkR3N6eTBVbFkvbTdkWDl3U3FqVW9ad2RpZXlCSnVxRVNhTW16TkJRSk9QWG9mS2NGRkFnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.226/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
