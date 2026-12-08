@@ -1,11 +1,11 @@
 {
-  "version": "0.2.230",
-  "notes": "ClassAiMate 교사 데스크 0.2.230 업데이트\n\n- 보드·글쓰기·토론 학습 경험 고도화: 학생·교사 통합 학급 보드 캔버스, 온글쓰기(On-Writing) 학생·교사 UI 개편 및 MCP 보정, 토론·숙의 P0/P1 개선을 반영했습니다.\n- 퀴즈·졸업앨범·반편성 개편: 퀴즈 아바타 난투 및 보스·푸드트럭·카페 모드, 졸업앨범 데스크·웹 통합 개편 및 MCP 완전 대응, 전출 예정 학생 끝번호 처리와 교사 데스크 퀴즈 준비 CTA를 개선했습니다.\n- 협업 문서·업무 노트·수업 자료: 공동 문서 인라인 조직도 개편, 팀 공유 링크 허용 목록 수정, 대용량 PDF 다단원 학습 자료 등록, 업무 노트 루트 정리·모바일 음성 입력 및 MCP 일괄 정리 기능을 추가했습니다.\n- AI(MCP) 확장 및 승인 UX: A2UI 코어·승인 카드, 웹 홈 AI 승인 배너, 과제·출결·학부모·수업자료·조직 관리 MCP 완전 대응을 반영했습니다.\n- 온보딩·음성 전사·다중 기기·운영 안정화: 첫 실행(FTUE) 및 음성 전사 온보딩 개편, macOS OneDrive 동기화·기기 목록 보정, 학년도 마감 자동 정리·이월, 다중 테넌트·공용 PC·모바일 대응, 폴링 백오프·오류 텔레메트리·비용/트래픽 최적화를 적용했습니다.",
-  "pub_date": "2026-12-07T19:08:25.094Z",
+  "version": "0.2.231",
+  "notes": "ClassAiMate 교사 데스크 0.2.231 (Store 1.2.231.0) 업데이트\n\n• 교사 데스크 화면·용어 정돈: 평가·시간표·출결 안내 문구와 용어를 알기 쉽게 평이화하고, 과제·상점·우체통·졸업앨범·학생 타임라인 및 홈 대시보드 사용성을 개선했습니다.\n• 반편성 엑셀 입력서식 전면 개편: 전용 OOXML 서식 빌더를 적용해 반편성 엑셀 입력 양식의 가독성과 입력 안내를 크게 높였습니다.\n• 반편성 수합 링크 안전 강화: 예시 학생 링크 유출을 차단하고, 빈 명단(0명) 상태의 반 링크 발급과 수합함 초기화 기능을 지원합니다.\n• AI(MCP) 기기 연결 안정화: 업무 노트·자료 MCP 요청의 로컬 기기 컨텍스트 전달을 보완하고 웹 승인 화면의 기기 선택 UX를 개선했습니다.\n• 학생·학부모 웹 화면 보완: 학부모 로그인, 진로·동료 설문 및 학생 지갑·은행·과제·타자 디펜스 화면의 표시와 반응형 레이아웃을 다듬었습니다.",
+  "pub_date": "2026-12-08T01:09:11.576Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTlvbUVEblhCTHhOYzhIVWV6RTQzSi9xWDloSWtha0lBcHRiWWlYQmpTOVhWV1BpeGhCWDlCWW9sMkpUZUN5Y3BSZUZBZTlhSU8wZFlheExSc3N5bGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5OTU3CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMwCnNSdnRURWdSdkNNNDZseit4eFdoOVBFaGJucFBSK1NTeWx0c2o0OGh4WDVjT0ZUSk44L0hCcXgzSXo0dEowRWhteGJtMTVyOEE5VUx2U3JYbWZRN0FRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.230/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYXhYaFUyK21ZL2FLb2VTeHdUem9WY0RPSVk2NjFVTzY3ZzdyVkwzUjV6aTR6dG9xUEJHanhvcHV5NTVnSlBVVTR4YmdTVG9mSUo2WjB1MHZtdlc0YkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxNTU2CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMxCkx6Z2dmZGM3V1JCdHI4TGcvUFN6SjhjbG1SUWlOR2krWTc3RXFLME85V2NQaHR1KzczWWMyVzZJU3RVYkRBYnM4Y2Y3OVJKU2JOclhxTDVKRjdSNkJBPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.231/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
