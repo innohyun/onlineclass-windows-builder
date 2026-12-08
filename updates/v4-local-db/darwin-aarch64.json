@@ -1,11 +1,11 @@
 {
-  "version": "0.2.232",
-  "notes": "ClassAiMate 교사 데스크 0.2.232 (Store 1.2.232.0) 업데이트\n\n• 수업 칠판 네이티브 통합 및 실시간 패드 미러링: 교사 데스크 안에 수업 칠판을 기본 탑재하고, 학생 패드 실시간 미러링과 수업 도구 기능을 강화했습니다.\n• 공유 업무(팀 허브) 전면 개편: 사이드바·1줄 목록 레이아웃과 3색 형광펜·3종 콜아웃 강조, 외부 공유 페이지 표시를 다듬고 업무 노트 일괄 정리·외부 링크 안전 안내를 보강했습니다.\n• 학생 학습자료·퀴즈 맵·과제 경험 고도화: 노션 블록형 학습자료 편집과 드래그 이미지 첨부, 2.5D 리마스터 퀴즈 맵 5종·시각 맵 선택기, 과제 갤러리 개편 및 용어 통일을 반영했습니다.\n• AI(MCP) 승인·연결 안정화: 원격 클라우드 MCP 승인과 멀티 기기 자동 동기화, 모바일 승인 배너를 지원하고 학습자료 이미지 첨부 MCP 연동을 추가했습니다.\n• 극한 다이어트 성능·안정성 최적화(Phase A+B): 로컬 SQLite WAL 안정화, 불필요한 폴링·네트워크 왕복 축소, 서버 락·캐시·실시간 룸 최적화를 적용해 응답 속도와 안정성을 크게 높였습니다.",
-  "pub_date": "2026-12-08T11:19:47.637Z",
+  "version": "0.2.233",
+  "notes": "ClassAiMate 교사 데스크 0.2.233 (Store 1.2.233.0) 업데이트\n\n• 전용 사이드바 UI/UX 확장 (과제 운영·설문 관리·퀴즈): 과제 운영, 설문 관리, 퀴즈 화면에 독립 전용 사이드바와 접기/드로어 모드를 적용해 교사 데스크 작업 동선을 통일했습니다.\n• 학급 보드 4종 업그레이드: 허브 4열 레이아웃·카드 ⚙ 설정 모달·전체화면 발표 모드·학생 화면과 동일한 아바타/인라인 댓글·이모티콘 캔버스 및 학생 화면 미리보기 토글을 추가했습니다.\n• 테마 일관성·클라우드 UI 동기화·상점 이미지 캐시: 21개 화면의 라이트/다크 테마 일관성을 정비하고, 사이드바 메뉴·테마 설정 계정 클라우드 동기화와 상점 상품 이미지 디스크·메모리 LRU 캐시를 적용했습니다.\n• 반편성·팀 허브·학생 웹 정비 및 MCP 일괄 정리 수정: 반편성 대용량 최적화(1~20반·600명)와 제약 우회 차단, 팀 허브 UI 개편, 학생 로그인/공지/맵 퀴즈 P0 수정, 업무 노트 일괄 정리 MCP 로컬 적용 오류를 수정했습니다.\n• 극한 다이어트 Phase C 성능 최적화: API Worker 번들 20.7% 축소, 웹 자산 WebP 전환(-47.9%), 주요 조회 ETag/304 응답 및 안전한 일일 테이블 압축(0901)으로 서버 응답 속도와 안정성을 높였습니다.",
+  "pub_date": "2026-12-08T15:53:56.707Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYStDaTE1YlQ0NFJQbkxxRHl5cTRJWVExUHVBM3FQeHhXN1VoK2pXM1pBQUptalFnWi9DOGduN0VhU05vN05MeHk5eFZUNEl5R0NFa0JnWU5yK3Rna1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI4MjA5CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMyCjdlWk1vem1oNU9DZzJNWDNYYTBOV21GZEFSdkFUeW1PMEd3VVNwRjFCYWZTQTBBaFpOM2QzWjFoeFBkSHhSZXp0ci9GT0FOTXh6bjZFQUNNa0w3Y0JnPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.232/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYThWQTZoTDFjM0lUcXFXZzlCeUkzR2loWHhuM2wvazR6cmdyTW1kU1hQek81SW5sL1FoZXlQWlEwVVpjT1RKeWNoL29BOUUrNjQwNlVFZFBaS1RFdlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ1MjAxCWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMzCklWdDhvRVpFZzl4Nis0dlZVSzl1cTRQeEFmaFhjbm9uTEtLNmlNSkFxaGNHQm5adTdzTjIyUFlHZVluSEgwaHc4L0pIZWJsMEQyK2lDWm5McCs0ekRBPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.233/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
