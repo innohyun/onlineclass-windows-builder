@@ -1,11 +1,11 @@
 {
-  "version": "0.2.233",
-  "notes": "ClassAiMate 교사 데스크 0.2.233 (Store 1.2.233.0) 업데이트\n\n• 전용 사이드바 UI/UX 확장 (과제 운영·설문 관리·퀴즈): 과제 운영, 설문 관리, 퀴즈 화면에 독립 전용 사이드바와 접기/드로어 모드를 적용해 교사 데스크 작업 동선을 통일했습니다.\n• 학급 보드 4종 업그레이드: 허브 4열 레이아웃·카드 ⚙ 설정 모달·전체화면 발표 모드·학생 화면과 동일한 아바타/인라인 댓글·이모티콘 캔버스 및 학생 화면 미리보기 토글을 추가했습니다.\n• 테마 일관성·클라우드 UI 동기화·상점 이미지 캐시: 21개 화면의 라이트/다크 테마 일관성을 정비하고, 사이드바 메뉴·테마 설정 계정 클라우드 동기화와 상점 상품 이미지 디스크·메모리 LRU 캐시를 적용했습니다.\n• 반편성·팀 허브·학생 웹 정비 및 MCP 일괄 정리 수정: 반편성 대용량 최적화(1~20반·600명)와 제약 우회 차단, 팀 허브 UI 개편, 학생 로그인/공지/맵 퀴즈 P0 수정, 업무 노트 일괄 정리 MCP 로컬 적용 오류를 수정했습니다.\n• 극한 다이어트 Phase C 성능 최적화: API Worker 번들 20.7% 축소, 웹 자산 WebP 전환(-47.9%), 주요 조회 ETag/304 응답 및 안전한 일일 테이블 압축(0901)으로 서버 응답 속도와 안정성을 높였습니다.",
-  "pub_date": "2026-12-08T15:53:56.707Z",
+  "version": "0.2.234",
+  "notes": "## ClassAiMate 교사 데스크 v0.2.234 주요 변경 사항\n\n- **음성 전사 UI/UX 개편 및 로컬 엔진 고도화**: 전사 화면 히어로 영역·엔진 선택 패널을 개편하고 온디바이스 Transcribe 2 Nano 로컬 엔진 지원을 추가했습니다.\n- **팀 편성(모둠 편성) UX 8종 통합**: 프리셋 모달, 수동 순서·색상 지정, TV 미러링 드래그 앤 드롭 동기화를 통합 반영했습니다.\n- **전용 사이드바 7종 통일 및 전역 뒤로/앞으로 탐색**: 공유 업무·학급 보드·업무 노트·과제·퀴즈·설문·반편성 전용 사이드바 상단 헤더를 통일하고 전역 `[←][→]` 화면 이동 이력을 추가했습니다.\n- **공유 업무·홈 대시보드 UX 개선**: 공유 업무 기본 범위 `모두 보기`, 개인 분류 펼침·건수·`미분류`, `중요·기한 없음`, `받은 업무` 배지, 1줄 일정 스트립, 홈 `일정 달력` 선택 표시 필터 및 `오늘의 알림 피드` 모달 깜빡임 제거를 반영했습니다.\n- **반편성 차세대 수합·규정 자동배치 및 태그/동반 패리티**: 4개 반 수합함 연동, 순수 규정 자동배치, 담임 화면 간소화, 7개 2그룹+분리·동반 모달을 적용했습니다.\n- **로컬 MCP 업무 노트 일괄 정리**: `desk_work_notes_manage` `batch_organize` 및 `nodeKind: \"folder\"` 지원을 추가했습니다.\n- **서버·DB 안정화 및 성능 개선**: 미소비 아웃박스 정리(`0904`), Wave D-1 읽기 최적화, 아바타 레이드 폴링 축소 및 MCP 2.0 응답 정합화를 반영했습니다.",
+  "pub_date": "2026-12-09T07:44:22.726Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYS82d25hOTlyWjlXbm81ZnQzTzF3NFVrZVhCQnZwZis0U3Y3K05NVDRhL0FJK2RNZGlDM0VIL0RadGw5aFFqTGZhQnRBLzRINFhHTFd0YVE2Wld6ZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ0Mzk0CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjMzCmRWTXovMnNrbis0aXJhQzdlK2RJcnkrTUlrR1lVb3NkdU44VVEvL2VsY2NvVXVVNHdJazlDOERyQlNPRFFkQzVvT1pqc0pyNTRnREI4S0JjaC90VUFRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.233/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTVnakFuOVU2UktoVG5LQUFqQ3hUYkNjU2RaNW4ydzVSNVREMXN6L2RDV0hRVkhlallrbWdTNUxORXZvUlU3MGQrcnAvS25hM2RZTkxHdjc1cmVUUWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxMDg4CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjM0CmJUYmhtVFE0ZWkxUVJHOGs0NCtjeVFKSW55ajd0ak9xbDhWWnY5UHFia1FBUWpwMHpuOGRYcmJyOS8vRERCUXZYcW8zNEprK0lEOE9yV292RXYxTEJ3PT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.234/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
