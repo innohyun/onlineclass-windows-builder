@@ -1,11 +1,11 @@
 {
-  "version": "0.2.234",
-  "notes": "## ClassAiMate 교사 데스크 v0.2.234 주요 변경 사항\n\n- **음성 전사 UI/UX 개편 및 로컬 엔진 고도화**: 전사 화면 히어로 영역·엔진 선택 패널을 개편하고 온디바이스 Transcribe 2 Nano 로컬 엔진 지원을 추가했습니다.\n- **팀 편성(모둠 편성) UX 8종 통합**: 프리셋 모달, 수동 순서·색상 지정, TV 미러링 드래그 앤 드롭 동기화를 통합 반영했습니다.\n- **전용 사이드바 7종 통일 및 전역 뒤로/앞으로 탐색**: 공유 업무·학급 보드·업무 노트·과제·퀴즈·설문·반편성 전용 사이드바 상단 헤더를 통일하고 전역 `[←][→]` 화면 이동 이력을 추가했습니다.\n- **공유 업무·홈 대시보드 UX 개선**: 공유 업무 기본 범위 `모두 보기`, 개인 분류 펼침·건수·`미분류`, `중요·기한 없음`, `받은 업무` 배지, 1줄 일정 스트립, 홈 `일정 달력` 선택 표시 필터 및 `오늘의 알림 피드` 모달 깜빡임 제거를 반영했습니다.\n- **반편성 차세대 수합·규정 자동배치 및 태그/동반 패리티**: 4개 반 수합함 연동, 순수 규정 자동배치, 담임 화면 간소화, 7개 2그룹+분리·동반 모달을 적용했습니다.\n- **로컬 MCP 업무 노트 일괄 정리**: `desk_work_notes_manage` `batch_organize` 및 `nodeKind: \"folder\"` 지원을 추가했습니다.\n- **서버·DB 안정화 및 성능 개선**: 미소비 아웃박스 정리(`0904`), Wave D-1 읽기 최적화, 아바타 레이드 폴링 축소 및 MCP 2.0 응답 정합화를 반영했습니다.",
-  "pub_date": "2026-12-09T07:44:22.726Z",
+  "version": "0.2.235",
+  "notes": "## ClassAiMate 교사 데스크 v0.2.235 긴급 핫픽스\n\n- **차년도 반편성 수합함 404 폴백 복구**: 반편성 수합함 상태 조회(`status`) 404 응답 시 목록(`list`) 폴백 재탐색으로 기존 수합함 배너를 정상 표시하고, 목록 조회 오류의 무음 처리를 제거했습니다.\n- **퀴즈 라이브 준비 화면 이탈 보호 정합화**: 라이브 준비 화면에서는 불필요한 미저장 이탈 경고(`dirty`)가 뜨지 않도록 정리하고, 문항 편집기·폴더 작업의 보호 가드는 유지했습니다.\n- **전체 지도 미리보기 모달 레이아웃 보정**: 맵 퀴즈 전체 지도 확대 모달의 폭·패널 정렬·이미지 비율(`contain`) 및 시맨틱 토큰을 정합화했습니다.\n- **맵 퀴즈 오답 관문 해금 차단 및 재도전 대기 기본값**: 일반 맵에서 오답 제출 시 관문이 해금되지 않도록 `allowsRetry` 판정 기준을 통일하고, 일반 맵 오답 재도전 대기 기본값을 15초(설정 전환 가능)로 적용했습니다.\n- **개인정보처리방침 v1.6 반영**: Android 3종 앱 권한·가족 정책 안내 및 계정·데이터 삭제 절차(`#account-deletion`)를 반영했습니다.",
+  "pub_date": "2026-12-09T09:35:22.385Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTRCWFF6LzF2WmVSa2pQRVY5K0RhM0lueGpLSHFvdHBQS2pLTHpuN0RnbVdSaTgrYzIwTjVZdUhlM3hrV1ZnZ0VId201SGkzbXQ3VWZXa0tIREVzbWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxODA4CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjM0ClN1MXFSdzdUdnNGcmpnWVNZZzV3dG1WVGtybm1lUHJjL0RIZ3FRYnJMNzlUTEt2SWJ5eTdtcyswL3RjN1Q2MWNlNk1wczN4enl2TkV4ZDhrNDRXM0RRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.234/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYSt3NWlsZTRERGhoTG9HOVpEZ3RpZWRXSmQvZmFZaTJkbUtqOGt1YlVHYVdDVmFNd3hBSTdOZHJjMkFXUG9xcnlyQnBRUjJqdEtCWjZ5c0luVlp4bndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA4NDcwCWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjM1Ck1wd001MUg0UlFEUFBndDA2RTNjMmljdll0MDFHdUQ5SnRCS245aTZKNTNVcHplTzA2RjV5bURhN0VEcVJZdWFRK2gxL2U3TFgyYXZrcDdld3N6Z0FBPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.235/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
