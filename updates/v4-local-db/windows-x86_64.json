@@ -1,11 +1,11 @@
 {
-  "version": "0.2.236",
-  "notes": "## ClassAiMate 교사 데스크 v0.2.236\n\n### 주요 변경 사항\n- **퀴즈 2단 집중 레이아웃 & 전용 사이드바 개편**: 퀴즈 관리 화면을 2단 레이아웃과 슬라이드 드로어로 개편하고, 전용 사이드바 4곳(퀴즈·과제·보드·팀)의 테마 토큰 통일, 평가 열 배치 정렬 및 공유 퀴즈 진입 문제를 수정했습니다.\n- **수업 칠판 굿노트급 펜 엔진 & 교사 패드 UX**: 가변 굵기·곡선 펜 엔진과 45ms 실시간 미러링을 적용하고, 교사 태블릿/웹용 95% 풀 캔버스·플로팅 펜 독·멀티터치/S펜 제스처·교실 리모컨 UX를 추가했습니다.\n- **학생 학습자료 전용 사이드바 & 대량 관리 개편**: 전용 사이드바(`공개된 자료`·`작성 중 초안`·`이 PC 보관본`, 교과/상태 필터)와 통합 검색·정렬·월별 그룹 2단 마스터-디테일 뷰를 도입했습니다.\n- **원자료 라이브러리 2단 등록 모달 & Windows 업로드 오류 수정**: 원자료 2단 드롭-퍼스트 등록 모달과 라이브러리 UI를 개편하고, Windows 청크 업로드 중 발생하던 `os error 5` 파일 핸들 동기화 문제를 수정했습니다.\n- **과제 운영 반복과제 내역 & 갤러리 개선**: 반복과제 6종의 우측 맞춤형 학생 내역 뷰를 제공하고, 과제 갤러리에서 사진·글 없이 제출 완료한 학생 카드도 명확히 표시합니다.\n- **마음 우체통 명칭 통일 & 팀 편성 TV 드래그 수정**: 학생 비밀/마음 상담 UI 명칭을 전 화면에서 `마음 우체통`으로 통일하고, Windows WebView2 환경의 팀 편성 TV 창 드래그 동작을 개선했습니다.\n- **교우관계 조사 전용 사이드바·맵 퀴즈 교실 TV 현황판 & 시상식·학급상점 정돈**: 교우관계 조사 전용 사이드바와 맵 퀴즈 교실 TV 실시간 진행 현황판·아바타 시상식을 통합했습니다.",
-  "pub_date": "2026-12-09T15:47:42.380Z",
+  "version": "0.2.237",
+  "notes": "## ClassAiMate 교사 데스크 v0.2.237\n\n### 주요 변경 사항\n- **ClassAimate 오리지널 클래식 라이브 퀴즈 TV 진행판 & 오디오**: 클래식 라이브 퀴즈 전용 독립 TV 진행판 창과 학생 응답/스트릭 연출을 ClassAimate 오리지널 테마로 개편하고, MIT SoundFont 기반 클래식 퀴즈 오디오 10곡과 3단 오프라인 캐시를 적용했습니다.\n- **5종 라이브 퀴즈 스튜디오 오디오 & 오프라인 캐시**: 보물 탐험·맵 퀴즈/TV 시상식·아바타 생존전·보스 레이드·푸드트럭 타이쿤에 MIT SoundFont 스튜디오 오디오 15곡과 3단 영구 캐시(메모리·Cache API·데스크 로컬 번들)를 연동했습니다.\n- **교실 공용 마이크로 SFX & 집중 BGM**: 수업·학급 운영 전반에 비침습 마이크로 효과음 15종, 집중 BGM 2곡, 학생 패드 주목 차임을 추가했습니다.\n- **수업자료 전용 사이드바 & 노션급 집중 에디터**: 수업자료 화면을 전용 사이드바(일일 시간표 1~6교시 즉시 열기·전체 자료함·원자료 라이브러리)와 집중 에디터로 개편하고, 현재 교시 맞춤 추천 원자료 1클릭 인용 드로어를 제공합니다.\n- **실시간 NEIS 학교 조회 & 신설학교 임시 개설**: 학년도 준비와 학급 설정에서 실시간 NEIS 학교 검색·도로명 주소/코드 확인을 지원하며, 미등록 신설학교도 임시 개설 후 정식 NEIS 코드 발급 시 승격할 수 있습니다.\n- **운영 신고 알림 & 모바일 호환성 개선**: 학생·웹 문제 신고 알림과 일일 요약 파이프라인을 보강하고, 동반 안드로이드 앱 4종을 targetSdk 36으로 최신화했습니다.",
+  "pub_date": "2026-12-09T22:35:50.728Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTVseGRqeXF3MFI1WmRqZVd6ZHpDZXU1ZTBKSnI4aWJUS3JFUFVYcm9NK1dxZnBnaEp2emcyMHB3QnJaTU9EWFVYT2dpQ3p0ZDg0R0EyNWxQM2ovcHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI5MDE5CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjM2CjdPY2h2QnFOL3RtU25RNWpJaWY2eDJ4TFlpTHNidXVJZnQ5eTVkUFVXcGlETUhONisvNWo3Z0JvdzN5cWM5UkZwL0xvQy9EYncxQXBxZUg2QXBzT0NBPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.236/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYXcyMDc3TkpIVUZ3dkNwOEVLY0daVi91NDdzdEIwTVNVNERKMnVaTDc0enBBZ25QT3g2a2pNeDFkWHNadkZMd25hUmtQcFRJTUVicnhtWGczNlpzS0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU1MTYzCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjM3CnFhdmE5RVU4NTZldjdBeFAzaDdpa0UxUmJZcjNrZXhOazVZWGNmUTlnMjAyS3JUZFNQMVBXNEdrWUh5UkhjOTFBSFlBTDdsTXdDQUIyL3RTYU5EbEJnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.237/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
