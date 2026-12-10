@@ -1,11 +1,11 @@
 {
-  "version": "0.2.239",
-  "notes": "# ClassAiMate 교사 데스크 v4 0.2.239\n\n- 반편성(NextGen) 우리 반 로컬 보호 강화, 전체화면 한 페이지 보기 및 2단계 자동 가배정(사유 표시)을 추가했습니다.\n- 반편성 v2 로컬 SQLite MCP 네이티브 읽기/저장 연동을 지원합니다.\n- 교감 승진 평정 점수 계산기·전략 시뮬레이터 화면을 교사 데스크에 전면 재설계해 탑재했습니다.\n- MCP 승인 요청 OS 알림을 클릭하면 교사 데스크 창과 승인 화면이 바로 열리도록 개선했습니다.\n- 야간·유휴 시간대 백그라운드 폴링을 절감하고, 서비스 이용 등급 정책에 맞춘 MCP 안전 중단을 적용했습니다.\n- 학교코드 NEIS 통합 시 기존 비밀번호 금고(학교·개인) AAD 무손실 복호화 호환을 추가했습니다.\n- 클래식 라이브 퀴즈 TV 대기실·그랜드 시상식·학생 종료 결과 홈 복귀 동선 및 학생 웹 SPA 탭 전환을 개선했습니다.",
-  "pub_date": "2026-12-10T12:03:30.434Z",
+  "version": "0.2.240",
+  "notes": "# ClassAiMate 교사 데스크 v4 0.2.240\n\n- 학습자료·과제보드 노션형 인라인 이미지·하이퍼링크 편집과 과제 예약 재수정, 수업자료 홈 복귀 동선을 개선했습니다.\n- 반편성 OneDrive 다중 PC 동기화, 내 반 서버 수합함 연동 및 수합 마감 잠금 게이트를 추가했습니다.\n- 교감 승진 평정기 자동 최신 판본 동기화, 연도별 로드맵·5단계 일몰, 62~65세 교감/교장 생애 시뮬레이터 및 근평 인원·석차 세분화를 반영했습니다.",
+  "pub_date": "2026-12-10T20:52:47.461Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYXlyUE1UNzl5QVlKcUFiYnBDZEVMam5OK2M2ZTRnZW9QcFJYY0NCOXZhVzA5NndpK3RhM3VTdnlnRmFjb2xyMjRDUmdxYzJIYjRRdDl6NGFSVVRYc2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAzNjIwCWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjM5Ck05VW1LbGVzeStXTTZYMktEZ2lUU3BMKzRhTWMrQnUyaFZ2dVhvam5hWHFBdUlRcnpqZ0RaSHBxU3V4QmVmVThuQmhTQjZFaVpyV2JSbFkyVGhkL0FBPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.239/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTFhbC9VQWRrN05SbjVjcXVpM0o4R3pWMVFKYnBCaHUzRDR0LzN2cVFlM2ZlWVJUUFc4dUpwR1kxejNwd0xCTlZvVnUrTlUwVk85aHpVa3JiV1lWeHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM1OTM1CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQwCnpvWjVINHhLTE5FZitUekhsY0RvMDRpS2xnNU9kR3VERlRJalZUc3VuUWJkQ0hIQ3pNdVpNT2M1dklwS3hUc1doOEpHeUxwbHlHNDdwQW5HMk8vaEJBPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.240/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
