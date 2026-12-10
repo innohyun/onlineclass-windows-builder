@@ -1,11 +1,11 @@
 {
-  "version": "0.2.238",
-  "notes": "## ClassAiMate 교사 데스크 v0.2.238\n\n### 주요 변경 사항\n- **클래식 라이브 퀴즈 3D 커스텀 엠블럼 · 자동 진행 · 칠판 전용 시상식**: 클래식 라이브 퀴즈에서 OS 이모지를 모두 제거하고 3D 커스텀 엠블럼 9종을 적용했습니다. 호스트 콘솔을 2단 레이아웃으로 개편하고 TV 자동 열기·자동 진행·`reading` 프로그레스/팝오버 수정과 칠판 전용 시상식(1인/다인/비경쟁 뷰)을 추가했습니다.\n- **교사 데스크 상단 바 `활동 제출 TV` 고정 버튼 & 1줄 슬림 헤더**: 데스크 상단 바에 `활동 제출 TV` 고정 실행 버튼을 추가하고, 활동 제출 TV 헤더를 54px 1줄 슬림 바와 3단 팝오버 구조로 간결하게 개편했습니다.\n- **반편성 협의안 인쇄 · 실제 수합함 연동 · 기타 태그 & 담임 메모 모달**: 반편성 전체화면 보드에 분리·동반 대상자를 표시하고 실명 숨기기 토글을 제거했으며, `협의안` 용어 통일과 진급반별·이전반별 협의용 반별 참고표 인쇄/PDF를 추가했습니다. 일반 담임은 협의·전체화면 보드를 읽기 전용으로 유지하고 실제 수합함(`app.submit`)으로 제출하며, `기타` 특이사항 태그·담임 메모 모달 및 상단 즉시 결과 피드백 배너를 제공합니다.\n- **조직 관리 영구 로딩 데드락 수정 & 미가입 전담교사 사전 권한 부여**: 학교 조직 관리·권한·전담 화면의 영구 로딩 데드락 및 결함 23건을 해결하고, 조직도에 등록된 가입 대기(예정) 전담교사에게도 담임 PC에서 허용 기능(명단·과제·보드)을 미리 예약한 뒤 이메일·1회용 연결 코드·관리자 확인 3경로로 안전 자동 활성화할 수 있도록 확장했습니다.",
-  "pub_date": "2026-12-10T04:51:06.868Z",
+  "version": "0.2.239",
+  "notes": "# ClassAiMate 교사 데스크 v4 0.2.239\n\n- 반편성(NextGen) 우리 반 로컬 보호 강화, 전체화면 한 페이지 보기 및 2단계 자동 가배정(사유 표시)을 추가했습니다.\n- 반편성 v2 로컬 SQLite MCP 네이티브 읽기/저장 연동을 지원합니다.\n- 교감 승진 평정 점수 계산기·전략 시뮬레이터 화면을 교사 데스크에 전면 재설계해 탑재했습니다.\n- MCP 승인 요청 OS 알림을 클릭하면 교사 데스크 창과 승인 화면이 바로 열리도록 개선했습니다.\n- 야간·유휴 시간대 백그라운드 폴링을 절감하고, 서비스 이용 등급 정책에 맞춘 MCP 안전 중단을 적용했습니다.\n- 학교코드 NEIS 통합 시 기존 비밀번호 금고(학교·개인) AAD 무손실 복호화 호환을 추가했습니다.\n- 클래식 라이브 퀴즈 TV 대기실·그랜드 시상식·학생 종료 결과 홈 복귀 동선 및 학생 웹 SPA 탭 전환을 개선했습니다.",
+  "pub_date": "2026-12-10T12:03:30.434Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYStQT1ZQWTRETmpVUnRBV0dHNUZ4UUpwa3Z4OU5KdlZiZzA0ODZ6K1V1KzBKVm5CMnlMUU0xakYxMzNrK1pWWkwzL0JKWVpHaG5Md3oxZWt3d0ptL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc3MzgyCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjM4ClZTTmpESHUwWmU3clh5Mi9rQTJXaTJjTFRDYmRrUVZacldDekpValF6emJHQ3EzazFsVU1XSHgzMG9KWkErNVd2Q05LTEwvTDdSME9NT1VXbjgyb0JRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.238/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYThTaUpBOGl6RFVQb3ZjRzZYSWhRYXR0NlBSeUJET1RONzlCZ1dnT3RnWkNYZlNwZWprWGR3N21DR2JRYkJsWTlTTzhBYm9kek1IamlpSU4vVVYvb2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAzNjIwCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjM5ClZwZlRWQmY2aXdlV0NxQ2x6Q2JlczdqTGk3ODZkM25Mbmg5MmZGZjU2ZXJTZisyUHREMzZmWEdoTFJoS3EzRlJ6KytPUVJyc3cySUVmcUw3YmZqYkF3PT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.239/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
