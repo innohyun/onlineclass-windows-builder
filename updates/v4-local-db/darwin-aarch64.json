@@ -1,11 +1,11 @@
 {
-  "version": "0.2.240",
-  "notes": "# ClassAiMate 교사 데스크 v4 0.2.240\n\n- 학습자료·과제보드 노션형 인라인 이미지·하이퍼링크 편집과 과제 예약 재수정, 수업자료 홈 복귀 동선을 개선했습니다.\n- 반편성 OneDrive 다중 PC 동기화, 내 반 서버 수합함 연동 및 수합 마감 잠금 게이트를 추가했습니다.\n- 교감 승진 평정기 자동 최신 판본 동기화, 연도별 로드맵·5단계 일몰, 62~65세 교감/교장 생애 시뮬레이터 및 근평 인원·석차 세분화를 반영했습니다.",
-  "pub_date": "2026-12-10T20:52:47.461Z",
+  "version": "0.2.241",
+  "notes": "# ClassAiMate 교사 데스크 v4 0.2.241\n\n- 반편성 담임 분리·동반 요청의 이름·번호 자동 파싱 편입, 다중 패스 연속 자동 최적화 솔버, 전체화면 보드 위반 강조 정합성을 개선했습니다.\n- 반편성 내 반 점수·배치 제외·특이사항 유실을 차단하고, 수합 마감 상태 잠금(학년부장·담임·웹 링크)과 확정본 우선 복원·평가 영역 정본 합산·로컬 리비전 충돌 재시도를 반영했습니다.\n- 반편성 조정 사유에서 `[자동 2차 조정]` 표기를 제거하고 엑셀 행 높이 자동 확장 및 입력서식 파싱 정합성을 보완했습니다.",
+  "pub_date": "2026-12-11T07:13:55.248Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYTFhbC9VQWRrN05SbjVjcXVpM0o4R3pWMVFKYnBCaHUzRDR0LzN2cVFlM2ZlWVJUUFc4dUpwR1kxejNwd0xCTlZvVnUrTlUwVk85aHpVa3JiV1lWeHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM1OTM1CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQwCnpvWjVINHhLTE5FZitUekhsY0RvMDRpS2xnNU9kR3VERlRJalZUc3VuUWJkQ0hIQ3pNdVpNT2M1dklwS3hUc1doOEpHeUxwbHlHNDdwQW5HMk8vaEJBPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.240/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYXdjVEQzRUFqdjc2NXlseDJqcEladGVQWFRwM29uZDNDSVFRUEVmZjBtZGhIOCtuV2ZpbURRREhnZWMvK3BNaU5TUjhqS1FNOGFkaU8rZkhuVitndXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTczMTQ5CWZpbGU6T25saW5lQ2xhc3MtdjQtTG9jYWwtU2Vuc2l0aXZlLVN0b3JlLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQxCkNZUDZRRnNKT2d3SHUxeVhCZ0tKVlJzQVJhaWxHV0d0SHdMSWNBdEFNZmUxTko5VDNJZjNYalVzb0pQOHZ6UkRqMmxVeS94aXlMMUpzV1pVUXRxc0FRPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-macos-v0.2.241/OnlineClass-v4-Local-Sensitive-Store-arm64.app.tar.gz"
     }
   }
 }
