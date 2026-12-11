@@ -1,11 +1,11 @@
 {
-  "version": "0.2.241",
-  "notes": "# ClassAiMate 교사 데스크 v4 0.2.241\n\n- 반편성 담임 분리·동반 요청의 이름·번호 자동 파싱 편입, 다중 패스 연속 자동 최적화 솔버, 전체화면 보드 위반 강조 정합성을 개선했습니다.\n- 반편성 내 반 점수·배치 제외·특이사항 유실을 차단하고, 수합 마감 상태 잠금(학년부장·담임·웹 링크)과 확정본 우선 복원·평가 영역 정본 합산·로컬 리비전 충돌 재시도를 반영했습니다.\n- 반편성 조정 사유에서 `[자동 2차 조정]` 표기를 제거하고 엑셀 행 높이 자동 확장 및 입력서식 파싱 정합성을 보완했습니다.",
-  "pub_date": "2026-12-11T07:13:55.248Z",
+  "version": "0.2.242",
+  "notes": "# ClassAiMate 교사 데스크 v4 0.2.242\n\n- macOS 기기 동기화·백업 자격증명을 단일 Keychain Vault로 통합해 학급 전환 시 반복 키체인 팝업과 연결 지연을 해소했습니다.\n- 차년도 반편성 로컬 SQLite 프로젝트 PK 불변성 보장, 학년부장 전체 반 직접 수정, 반별 수합 병합·마감 잠금·동시 제출 경합 안정성을 강화했습니다.\n- 설문 안내문 마크다운 안전 렌더링과 최대 4,000자 입력·전폭 표시·긴 안내문 접기 토글을 반영했습니다.",
+  "pub_date": "2026-12-11T10:05:27.334Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYStCWW9LM0RXTzJiRkQyMDBGUFd1MW1ITHYwYmZQTGZVU01vSFRWS1M4am9odGJUd0tzZmlsenF2bjBRRXJKeTl5RC9IVFEzd05iQnUwRVpJTjJZcmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTczMTQ5CWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjQxCjlIMjJJK1pkTEYxdVZMK2R2bzU5L2JUdjVqenVBNzQ3T0NINWRqQVRmcTZPdVBDbmNWU3BoZFpldm9seXVYNVBjbWhYZ3lMNENPeTlNMTY0bnVLMERRPT0K",
-      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.241/OnlineClass-v4-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0N3TmJNT2gxYS9JK2hTQXdGOVkyQU5uME02ZWRMK05nK0NYVUJFZU9kN3Z1MXZoWno0UmhkOEk5Uk1hd3pVbjhZSTNqbzVsbE85U3F4RDUrS3VTNGV1eWFkUlp0VEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgyNzQyCWZpbGU6T25saW5lQ2xhc3MtdjQtV2luZG93cy1TZXR1cC5leGUJdmVyc2lvbjowLjIuMjQyCm9ueWdZQW1MQm90SEtDendQM09TazhIUDFaU1AvZVJFbHZCeEo2VUIxazNGQ24vT2paRzZVZGdzdmZ2ZkFVcnk5TG1jWjM3U2grcFo5Qm1VTUVJNUJnPT0K",
+      "url": "https://github.com/innohyun/onlineclass-windows-builder/releases/download/v4-local-sensitive-store-v0.2.242/OnlineClass-v4-Windows-Setup.exe"
     }
   }
 }
